@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-29T05:01:04.586Z",
+  "updated_at": "2026-11-29T17:02:28.667Z",
   "retention_days": 30,
   "stats": {
-    "total_active_offers": 33,
-    "total_brands": 25,
+    "total_active_offers": 34,
+    "total_brands": 26,
     "total_channels": 25,
     "top_brands": [
       {
@@ -35,6 +35,11 @@
         "brand": "Emma",
         "active_codes": 2,
         "total_mentions": 2
+      },
+      {
+        "brand": "Oral B",
+        "active_codes": 1,
+        "total_mentions": 1
       },
       {
         "brand": "Ultrapremiumdirect",
@@ -140,6 +145,14 @@
         "avatar": "https://yt3.googleusercontent.com/8e1-6kx0mo8BRgIkkO4u7auZlaACmHyAvaEeEtl1mW6csiZtli6p-PHDi7-R5ZkT-Afr98X_=s900-c-k-c0x00ffffff-no-rj",
         "active_codes": 3,
         "total_mentions": 3
+      },
+      {
+        "id": "UCgvqvBoSHB1ctlyyhoHrGwQ",
+        "name": "Amixem",
+        "handle": "@Amixem",
+        "avatar": "https://yt3.googleusercontent.com/mkxR4YNTUBJAjuq020488wM8yHSCZ4Kwn0etJyYyGTL86LnEiIzu5uhw8EwmPpRxavKYXyQ4Hmk=s900-c-k-c0x00ffffff-no-rj",
+        "active_codes": 2,
+        "total_mentions": 2
       },
       {
         "id": "UCC1Tdag0L4dfOEDAsWW6TvQ",
@@ -254,14 +267,6 @@
         "total_mentions": 1
       },
       {
-        "id": "UCgvqvBoSHB1ctlyyhoHrGwQ",
-        "name": "Amixem",
-        "handle": "@Amixem",
-        "avatar": "https://yt3.googleusercontent.com/mkxR4YNTUBJAjuq020488wM8yHSCZ4Kwn0etJyYyGTL86LnEiIzu5uhw8EwmPpRxavKYXyQ4Hmk=s900-c-k-c0x00ffffff-no-rj",
-        "active_codes": 1,
-        "total_mentions": 1
-      },
-      {
         "id": "UCVwG9JHqGLfEO-4TkF-lf2g",
         "name": "Nowtech",
         "handle": "@nowtech",
@@ -336,6 +341,27 @@
     ]
   },
   "offers": [
+    {
+      "id": "oral-b|amixem15|--gvqv-o---1ctlyyho-r-w-",
+      "brand": "Oral B",
+      "promo_code": "AMIXEM15",
+      "discount_value": 15,
+      "discount_unit": "%",
+      "discount_label": "-15%",
+      "offer": "sur l'ensemble du site, valable jusqu'au 15 janvier",
+      "link": "http://OralB.fr",
+      "video_url": "https://www.youtube.com/watch?v=zrVyz2CqTSs",
+      "video_published_at": "2026-11-29T16:25:12+00:00",
+      "channel": {
+        "id": "UCgvqvBoSHB1ctlyyhoHrGwQ",
+        "name": "Amixem",
+        "handle": "@Amixem",
+        "avatar": "https://yt3.googleusercontent.com/mkxR4YNTUBJAjuq020488wM8yHSCZ4Kwn0etJyYyGTL86LnEiIzu5uhw8EwmPpRxavKYXyQ4Hmk=s900-c-k-c0x00ffffff-no-rj"
+      },
+      "first_seen_at": "2026-11-29T17:02:28.667Z",
+      "last_seen_at": "2026-11-29T17:02:28.667Z",
+      "mentions_count": 1
+    },
     {
       "id": "ultrapremiumdirect|maghla25|--hz-f-fgk7s-5--dy2r1-ow",
       "brand": "Ultrapremiumdirect",
@@ -1439,7 +1465,18 @@
     "https://www.youtube.com/shorts/Jpg-0l6KBMs",
     "https://www.youtube.com/shorts/5pBvJ6Bvaqo",
     "https://www.youtube.com/watch?v=n1ZRoGqi-l0",
-    "https://www.youtube.com/shorts/SzCqXWNg4cI"
+    "https://www.youtube.com/shorts/SzCqXWNg4cI",
+    "https://www.youtube.com/watch?v=zrVyz2CqTSs",
+    "https://www.youtube.com/watch?v=C6x8hMTs2g8",
+    "https://www.youtube.com/watch?v=-L_0yDXG9jc",
+    "https://www.youtube.com/shorts/jn_wyx1AR8c",
+    "https://www.youtube.com/shorts/bLzzPWOI_Qc",
+    "https://www.youtube.com/shorts/L5XcGoM-ZV0",
+    "https://www.youtube.com/shorts/Btxfi5dHCVg",
+    "https://www.youtube.com/watch?v=sarvxhdbclA",
+    "https://www.youtube.com/watch?v=rs4I0JUAqA4",
+    "https://www.youtube.com/shorts/5sKEkazS9jU",
+    "https://www.youtube.com/shorts/Lj2nN6JH8QA"
   ],
   "channels_cache": {
     "@Squeezie": {
