@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-28T17:02:29.312Z",
+  "updated_at": "2026-11-29T05:01:04.586Z",
   "retention_days": 30,
   "stats": {
-    "total_active_offers": 35,
-    "total_brands": 27,
+    "total_active_offers": 33,
+    "total_brands": 25,
     "total_channels": 25,
     "top_brands": [
       {
@@ -130,16 +130,6 @@
         "brand": "Infomax",
         "active_codes": 1,
         "total_mentions": 1
-      },
-      {
-        "brand": "o2switch",
-        "active_codes": 1,
-        "total_mentions": 1
-      },
-      {
-        "brand": "Delko",
-        "active_codes": 1,
-        "total_mentions": 1
       }
     ],
     "top_channels": [
@@ -152,26 +142,18 @@
         "total_mentions": 3
       },
       {
-        "id": "UCZo7D6E3ejS7KpsmpfVRRzw",
-        "name": "Aywen",
-        "handle": "@Aywen",
-        "avatar": "https://yt3.googleusercontent.com/im1Ym-hvszy5dfx7ebMzvWlc10gUdEUpUgGMsc50r_eiY1tnDcdfvSTYZRnor0TaooEi8HaPvuc=s900-c-k-c0x00ffffff-no-rj",
-        "active_codes": 3,
-        "total_mentions": 3
-      },
-      {
-        "id": "UCB9gfNOymNLIm5J8lf4MhtA",
-        "name": "Sylvain Lyve",
-        "handle": "@SylvainLyve",
-        "avatar": "https://yt3.googleusercontent.com/VIUzUgC_byAkR-ZVQkcTNeu1bV2DL1r4edu993uQwKMwh14vrffbnZJUKRTM-G6-JVac1d8Vd2E=s900-c-k-c0x00ffffff-no-rj",
-        "active_codes": 2,
-        "total_mentions": 4
-      },
-      {
         "id": "UCC1Tdag0L4dfOEDAsWW6TvQ",
         "name": "Nassim Sahili",
         "handle": "@NassimSahili",
         "avatar": "https://yt3.googleusercontent.com/wasLlwaceOgI1C2NzLrAZHqolQEhN09KLgGl2Z8iXtxvF97dc0BbteTu9shAdoE4VSNuzEbb=s900-c-k-c0x00ffffff-no-rj",
+        "active_codes": 2,
+        "total_mentions": 2
+      },
+      {
+        "id": "UCZo7D6E3ejS7KpsmpfVRRzw",
+        "name": "Aywen",
+        "handle": "@Aywen",
+        "avatar": "https://yt3.googleusercontent.com/im1Ym-hvszy5dfx7ebMzvWlc10gUdEUpUgGMsc50r_eiY1tnDcdfvSTYZRnor0TaooEi8HaPvuc=s900-c-k-c0x00ffffff-no-rj",
         "active_codes": 2,
         "total_mentions": 2
       },
@@ -230,6 +212,14 @@
         "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_kSPG3h89eFoHhkLFYl_VQ6OkFpLCfpZUSuIWkRJt0sI-E=s900-c-k-c0x00ffffff-no-rj",
         "active_codes": 1,
         "total_mentions": 1
+      },
+      {
+        "id": "UCB9gfNOymNLIm5J8lf4MhtA",
+        "name": "Sylvain Lyve",
+        "handle": "@SylvainLyve",
+        "avatar": "https://yt3.googleusercontent.com/VIUzUgC_byAkR-ZVQkcTNeu1bV2DL1r4edu993uQwKMwh14vrffbnZJUKRTM-G6-JVac1d8Vd2E=s900-c-k-c0x00ffffff-no-rj",
+        "active_codes": 1,
+        "total_mentions": 3
       },
       {
         "id": "UCRhyS_ylPQ5GWBl1lK92ftA",
@@ -1038,48 +1028,6 @@
       "last_seen_at": "2026-11-24T15:29:20.979Z",
       "mentions_count": 1,
       "video_published_at": "2026-11-01T15:06:34+00:00"
-    },
-    {
-      "id": "o2switch|aywen10|---o7-6-3ej-7-psmpf---zw",
-      "brand": "o2switch",
-      "promo_code": "AYWEN10",
-      "discount_value": 10,
-      "discount_unit": "%",
-      "discount_label": "-10%",
-      "offer": "10% de réduction",
-      "link": "https://osw.li/aywen",
-      "video_url": "https://www.youtube.com/watch?v=s9N3MCOrN7I",
-      "video_published_at": "2026-10-29T18:58:51+00:00",
-      "channel": {
-        "id": "UCZo7D6E3ejS7KpsmpfVRRzw",
-        "name": "Aywen",
-        "handle": "@Aywen",
-        "avatar": "https://yt3.googleusercontent.com/im1Ym-hvszy5dfx7ebMzvWlc10gUdEUpUgGMsc50r_eiY1tnDcdfvSTYZRnor0TaooEi8HaPvuc=s900-c-k-c0x00ffffff-no-rj"
-      },
-      "first_seen_at": "2026-11-25T10:42:38.143Z",
-      "last_seen_at": "2026-11-25T10:42:38.143Z",
-      "mentions_count": 1
-    },
-    {
-      "id": "delko|sylvain20|---9gf--ym---m5-8lf4-ht-",
-      "brand": "Delko",
-      "promo_code": "SYLVAIN20",
-      "discount_value": 20,
-      "discount_unit": "%",
-      "discount_label": "-20%",
-      "offer": "20% de réduction sur la carrosserie",
-      "link": "https://delko.short.gy/jeu-concours-delko-carrosserie",
-      "video_url": "https://www.youtube.com/watch?v=gMUfOiuXAT4",
-      "channel": {
-        "id": "UCB9gfNOymNLIm5J8lf4MhtA",
-        "name": "Sylvain Lyve",
-        "handle": "@SylvainLyve",
-        "avatar": "https://yt3.googleusercontent.com/VIUzUgC_byAkR-ZVQkcTNeu1bV2DL1r4edu993uQwKMwh14vrffbnZJUKRTM-G6-JVac1d8Vd2E=s900-c-k-c0x00ffffff-no-rj"
-      },
-      "first_seen_at": "2026-11-24T19:33:31.618Z",
-      "last_seen_at": "2026-11-24T19:33:31.618Z",
-      "mentions_count": 1,
-      "video_published_at": "2026-10-29T17:15:31+00:00"
     }
   ],
   "processed_videos": [
@@ -1484,7 +1432,14 @@
     "https://www.youtube.com/watch?v=WUzSdbuskRc",
     "https://www.youtube.com/watch?v=LMkmuEwjMHU",
     "https://www.youtube.com/watch?v=yS_ohfFDqMY",
-    "https://www.youtube.com/shorts/4Wq4rmO-6O4"
+    "https://www.youtube.com/shorts/4Wq4rmO-6O4",
+    "https://www.youtube.com/shorts/NjsXx_1YHtQ",
+    "https://www.youtube.com/shorts/kh7Dq-36E90",
+    "https://www.youtube.com/shorts/PcRUNY1BXbg",
+    "https://www.youtube.com/shorts/Jpg-0l6KBMs",
+    "https://www.youtube.com/shorts/5pBvJ6Bvaqo",
+    "https://www.youtube.com/watch?v=n1ZRoGqi-l0",
+    "https://www.youtube.com/shorts/SzCqXWNg4cI"
   ],
   "channels_cache": {
     "@Squeezie": {
