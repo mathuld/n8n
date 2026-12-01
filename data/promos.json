@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-01T05:01:24.556Z",
+  "updated_at": "2026-12-01T17:01:48.574Z",
   "retention_days": 30,
   "stats": {
     "total_active_offers": 34,
-    "total_brands": 26,
-    "total_channels": 25,
+    "total_brands": 27,
+    "total_channels": 24,
     "top_brands": [
       {
         "brand": "RHINOSHIELD",
@@ -15,11 +15,6 @@
         "brand": "Holy",
         "active_codes": 3,
         "total_mentions": 3
-      },
-      {
-        "brand": "CarVertical",
-        "active_codes": 2,
-        "total_mentions": 4
       },
       {
         "brand": "Hostinger",
@@ -35,6 +30,11 @@
         "brand": "Emma",
         "active_codes": 2,
         "total_mentions": 2
+      },
+      {
+        "brand": "BackMarket",
+        "active_codes": 1,
+        "total_mentions": 1
       },
       {
         "brand": "Scuf",
@@ -60,6 +60,11 @@
         "brand": "Holy Energy",
         "active_codes": 1,
         "total_mentions": 1
+      },
+      {
+        "brand": "CarVertical",
+        "active_codes": 1,
+        "total_mentions": 3
       },
       {
         "brand": "Higgsfield",
@@ -147,6 +152,14 @@
         "total_mentions": 3
       },
       {
+        "id": "UCDPK_MTu3uTUFJXRVcTJcEw",
+        "name": "Mcfly et Carlito",
+        "handle": "@LeFatShow",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_kSPG3h89eFoHhkLFYl_VQ6OkFpLCfpZUSuIWkRJt0sI-E=s900-c-k-c0x00ffffff-no-rj",
+        "active_codes": 2,
+        "total_mentions": 2
+      },
+      {
         "id": "UCCFqUJYKT97UerMmb6DM0bw",
         "name": "GOTAGA",
         "handle": "@Gotaga",
@@ -215,14 +228,6 @@
         "name": "JeanBaptisteShow",
         "handle": "@JeanBaptisteShow",
         "avatar": "https://yt3.googleusercontent.com/wP0QSNgo7duKo-cVZ_PMpsH3T2n56yCekSzyvp2f6gdoZ7E2U0cY14rrSqVlhWj8gh1zGePHNOQ=s900-c-k-c0x00ffffff-no-rj",
-        "active_codes": 1,
-        "total_mentions": 1
-      },
-      {
-        "id": "UCDPK_MTu3uTUFJXRVcTJcEw",
-        "name": "Mcfly et Carlito",
-        "handle": "@LeFatShow",
-        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_kSPG3h89eFoHhkLFYl_VQ6OkFpLCfpZUSuIWkRJt0sI-E=s900-c-k-c0x00ffffff-no-rj",
         "active_codes": 1,
         "total_mentions": 1
       },
@@ -329,18 +334,31 @@
         "avatar": "https://yt3.googleusercontent.com/RUb9pWwhDr8-uv4WTOOvn_c6cc1K5yHa2dPrOx7nqT8K2Ez1wYnVUQO_4PCJwMxOtZGg9vvZbw=s900-c-k-c0x00ffffff-no-rj",
         "active_codes": 1,
         "total_mentions": 1
-      },
-      {
-        "id": "UCow2IGnug1l3Xazkrc5jM_Q",
-        "name": "JOYCA",
-        "handle": "@Joyca",
-        "avatar": "https://yt3.googleusercontent.com/F5R-8dCR4OsDu1Rs_2RE20e6LUNFDJW6VemSqToit8XvdfoSj1DXJXb0Dc4aT_YEv-5TsFCF=s900-c-k-c0x00ffffff-no-rj",
-        "active_codes": 1,
-        "total_mentions": 1
       }
     ]
   },
   "offers": [
+    {
+      "id": "backmarket|mcflyetcarlito20|--------u3u-------c--c-w",
+      "brand": "BackMarket",
+      "promo_code": "MCFLYETCARLITO20",
+      "discount_value": 20,
+      "discount_unit": "€",
+      "discount_label": "-20€",
+      "offer": "20€ de réduction jusqu’au 31 décembre 2026",
+      "link": "https://play.bump.fr/BackMarketMCU",
+      "video_url": "https://www.youtube.com/watch?v=k7syOiSdXa4",
+      "video_published_at": "2026-12-01T16:22:31+00:00",
+      "channel": {
+        "id": "UCDPK_MTu3uTUFJXRVcTJcEw",
+        "name": "Mcfly et Carlito",
+        "handle": "@LeFatShow",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_kSPG3h89eFoHhkLFYl_VQ6OkFpLCfpZUSuIWkRJt0sI-E=s900-c-k-c0x00ffffff-no-rj"
+      },
+      "first_seen_at": "2026-12-01T17:01:48.574Z",
+      "last_seen_at": "2026-12-01T17:01:48.574Z",
+      "mentions_count": 1
+    },
     {
       "id": "scuf|gotaga|----q-----97-er-mb6--0bw",
       "brand": "Scuf",
@@ -1033,27 +1051,6 @@
       "last_seen_at": "2026-11-24T15:29:20.979Z",
       "mentions_count": 1,
       "video_published_at": "2026-11-03T18:45:28+00:00"
-    },
-    {
-      "id": "carvertical|joyca|--ow2--nug1l3-azkrc5j---",
-      "brand": "carVertical",
-      "promo_code": "JOYCA",
-      "discount_value": 20,
-      "discount_unit": "%",
-      "discount_label": "-20%",
-      "offer": "sur votre rapport carVertical",
-      "link": "https://www.carvertical.com/joyca",
-      "video_url": "https://www.youtube.com/watch?v=v9wYSebfh4o",
-      "channel": {
-        "id": "UCow2IGnug1l3Xazkrc5jM_Q",
-        "name": "JOYCA",
-        "handle": "@Joyca",
-        "avatar": "https://yt3.googleusercontent.com/F5R-8dCR4OsDu1Rs_2RE20e6LUNFDJW6VemSqToit8XvdfoSj1DXJXb0Dc4aT_YEv-5TsFCF=s900-c-k-c0x00ffffff-no-rj"
-      },
-      "first_seen_at": "2026-11-24T15:29:20.979Z",
-      "last_seen_at": "2026-11-24T15:29:20.979Z",
-      "mentions_count": 1,
-      "video_published_at": "2026-11-01T15:06:34+00:00"
     }
   ],
   "processed_videos": [
@@ -1502,7 +1499,20 @@
     "https://www.youtube.com/watch?v=LZjwk2rRbK0",
     "https://www.youtube.com/watch?v=deSDF79-sfY",
     "https://www.youtube.com/shorts/bWC-UL2CvOg",
-    "https://www.youtube.com/watch?v=hIBC0q2SKZ4"
+    "https://www.youtube.com/watch?v=hIBC0q2SKZ4",
+    "https://www.youtube.com/shorts/APxyMz5eTSY",
+    "https://www.youtube.com/watch?v=k7syOiSdXa4",
+    "https://www.youtube.com/shorts/bfx5qm49NAE",
+    "https://www.youtube.com/shorts/-wb-mybwI6Y",
+    "https://www.youtube.com/shorts/DP79Zh8i87I",
+    "https://www.youtube.com/shorts/k_ct5N5hCLI",
+    "https://www.youtube.com/watch?v=aKqqacm0BZM",
+    "https://www.youtube.com/shorts/9o8LSue7ylI",
+    "https://www.youtube.com/shorts/fqdxAYZ2S8g",
+    "https://www.youtube.com/shorts/xMM9MV5s9Sg",
+    "https://www.youtube.com/shorts/KgIHWk6RTKQ",
+    "https://www.youtube.com/shorts/-LyM5HfuYe4",
+    "https://www.youtube.com/watch?v=PO3QxyyeyQk"
   ],
   "channels_cache": {
     "@Squeezie": {
