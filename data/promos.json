@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-01T17:01:48.574Z",
+  "updated_at": "2026-12-02T05:01:51.183Z",
   "retention_days": 30,
   "stats": {
-    "total_active_offers": 34,
-    "total_brands": 27,
+    "total_active_offers": 35,
+    "total_brands": 28,
     "total_channels": 24,
     "top_brands": [
       {
@@ -30,6 +30,11 @@
         "brand": "Emma",
         "active_codes": 2,
         "total_mentions": 2
+      },
+      {
+        "brand": "o2switch",
+        "active_codes": 1,
+        "total_mentions": 1
       },
       {
         "brand": "BackMarket",
@@ -144,6 +149,14 @@
     ],
     "top_channels": [
       {
+        "id": "UCZo7D6E3ejS7KpsmpfVRRzw",
+        "name": "Aywen",
+        "handle": "@Aywen",
+        "avatar": "https://yt3.googleusercontent.com/im1Ym-hvszy5dfx7ebMzvWlc10gUdEUpUgGMsc50r_eiY1tnDcdfvSTYZRnor0TaooEi8HaPvuc=s900-c-k-c0x00ffffff-no-rj",
+        "active_codes": 3,
+        "total_mentions": 3
+      },
+      {
         "id": "UC5X4e8ScZI2AFd_vkjSoyoQ",
         "name": "AstronoGeek",
         "handle": "@Astronogeek",
@@ -180,14 +193,6 @@
         "name": "Nassim Sahili",
         "handle": "@NassimSahili",
         "avatar": "https://yt3.googleusercontent.com/wasLlwaceOgI1C2NzLrAZHqolQEhN09KLgGl2Z8iXtxvF97dc0BbteTu9shAdoE4VSNuzEbb=s900-c-k-c0x00ffffff-no-rj",
-        "active_codes": 2,
-        "total_mentions": 2
-      },
-      {
-        "id": "UCZo7D6E3ejS7KpsmpfVRRzw",
-        "name": "Aywen",
-        "handle": "@Aywen",
-        "avatar": "https://yt3.googleusercontent.com/im1Ym-hvszy5dfx7ebMzvWlc10gUdEUpUgGMsc50r_eiY1tnDcdfvSTYZRnor0TaooEi8HaPvuc=s900-c-k-c0x00ffffff-no-rj",
         "active_codes": 2,
         "total_mentions": 2
       },
@@ -338,6 +343,27 @@
     ]
   },
   "offers": [
+    {
+      "id": "o2switch|aywen10|---o7-6-3ej-7-psmpf---zw",
+      "brand": "o2switch",
+      "promo_code": "AYWEN10",
+      "discount_value": 10,
+      "discount_unit": "%",
+      "discount_label": "-10%",
+      "offer": "10% de réduction cumulable",
+      "link": "https://osw.li/aywen",
+      "video_url": "https://www.youtube.com/watch?v=9uPaMAEpdtE",
+      "video_published_at": "2026-12-01T19:03:34+00:00",
+      "channel": {
+        "id": "UCZo7D6E3ejS7KpsmpfVRRzw",
+        "name": "Aywen",
+        "handle": "@Aywen",
+        "avatar": "https://yt3.googleusercontent.com/im1Ym-hvszy5dfx7ebMzvWlc10gUdEUpUgGMsc50r_eiY1tnDcdfvSTYZRnor0TaooEi8HaPvuc=s900-c-k-c0x00ffffff-no-rj"
+      },
+      "first_seen_at": "2026-12-02T05:01:51.183Z",
+      "last_seen_at": "2026-12-02T05:01:51.183Z",
+      "mentions_count": 1
+    },
     {
       "id": "backmarket|mcflyetcarlito20|--------u3u-------c--c-w",
       "brand": "BackMarket",
@@ -1512,7 +1538,14 @@
     "https://www.youtube.com/shorts/xMM9MV5s9Sg",
     "https://www.youtube.com/shorts/KgIHWk6RTKQ",
     "https://www.youtube.com/shorts/-LyM5HfuYe4",
-    "https://www.youtube.com/watch?v=PO3QxyyeyQk"
+    "https://www.youtube.com/watch?v=PO3QxyyeyQk",
+    "https://www.youtube.com/shorts/VedsuStFxes",
+    "https://www.youtube.com/watch?v=R6v04ZIC7t8",
+    "https://www.youtube.com/shorts/z6dA2eNnpTU",
+    "https://www.youtube.com/shorts/A1cQx0kats4",
+    "https://www.youtube.com/shorts/DMiqkPDIGbA",
+    "https://www.youtube.com/shorts/lJv0cyXRgJE",
+    "https://www.youtube.com/watch?v=9uPaMAEpdtE"
   ],
   "channels_cache": {
     "@Squeezie": {
