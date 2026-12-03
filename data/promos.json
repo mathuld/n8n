@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-02T17:01:07.854Z",
+  "updated_at": "2026-12-03T05:01:25.440Z",
   "retention_days": 30,
   "stats": {
-    "total_active_offers": 35,
-    "total_brands": 28,
+    "total_active_offers": 36,
+    "total_brands": 29,
     "total_channels": 24,
     "top_brands": [
       {
@@ -30,6 +30,11 @@
         "brand": "Emma",
         "active_codes": 2,
         "total_mentions": 2
+      },
+      {
+        "brand": "CertiDeal",
+        "active_codes": 1,
+        "total_mentions": 1
       },
       {
         "brand": "o2switch",
@@ -149,6 +154,14 @@
     ],
     "top_channels": [
       {
+        "id": "UCTOAKgwfqqCbOytF3RNGGVw",
+        "name": "Monsieur GRrr",
+        "handle": "@MonsieurGRrr",
+        "avatar": "https://yt3.googleusercontent.com/7BzztInwDwguh28K0GAWJhvvNXvTQOc4_ziTmHOUSAN2uOV3Qwm_qPmyFQrAu0t5W0vTbhIY=s900-c-k-c0x00ffffff-no-rj",
+        "active_codes": 3,
+        "total_mentions": 3
+      },
+      {
         "id": "UCZo7D6E3ejS7KpsmpfVRRzw",
         "name": "Aywen",
         "handle": "@Aywen",
@@ -201,14 +214,6 @@
         "name": "TheiCollection",
         "handle": "@TheiCollection",
         "avatar": "https://yt3.googleusercontent.com/YOY2CmBga44F7Mja5HmH0exD6JTwAiETthp3OOrR9KgM4tsb04KzGroSw8cQ0Y30GL0uT85BCg=s900-c-k-c0x00ffffff-no-rj",
-        "active_codes": 2,
-        "total_mentions": 2
-      },
-      {
-        "id": "UCTOAKgwfqqCbOytF3RNGGVw",
-        "name": "Monsieur GRrr",
-        "handle": "@MonsieurGRrr",
-        "avatar": "https://yt3.googleusercontent.com/7BzztInwDwguh28K0GAWJhvvNXvTQOc4_ziTmHOUSAN2uOV3Qwm_qPmyFQrAu0t5W0vTbhIY=s900-c-k-c0x00ffffff-no-rj",
         "active_codes": 2,
         "total_mentions": 2
       },
@@ -343,6 +348,27 @@
     ]
   },
   "offers": [
+    {
+      "id": "certideal|monsiergrr|------gwfqq-b-yt-3-----w",
+      "brand": "CertiDeal",
+      "promo_code": "MONSIERGRR",
+      "discount_value": null,
+      "discount_unit": null,
+      "discount_label": null,
+      "offer": "Code promo pour CertiDeal",
+      "link": "https://certideal.short.gy/MonsierGRR",
+      "video_url": "https://www.youtube.com/watch?v=YlsWPLDVgWU",
+      "video_published_at": "2026-12-02T17:16:42+00:00",
+      "channel": {
+        "id": "UCTOAKgwfqqCbOytF3RNGGVw",
+        "name": "Monsieur GRrr",
+        "handle": "@MonsieurGRrr",
+        "avatar": "https://yt3.googleusercontent.com/7BzztInwDwguh28K0GAWJhvvNXvTQOc4_ziTmHOUSAN2uOV3Qwm_qPmyFQrAu0t5W0vTbhIY=s900-c-k-c0x00ffffff-no-rj"
+      },
+      "first_seen_at": "2026-12-03T05:01:25.440Z",
+      "last_seen_at": "2026-12-03T05:01:25.440Z",
+      "mentions_count": 1
+    },
     {
       "id": "o2switch|aywen10|---o7-6-3ej-7-psmpf---zw",
       "brand": "o2switch",
@@ -1555,7 +1581,15 @@
     "https://www.youtube.com/shorts/OuSIfHwaRoQ",
     "https://www.youtube.com/shorts/pweX8zLK9ZA",
     "https://www.youtube.com/shorts/i9WMm1ZyxD0",
-    "https://www.youtube.com/watch?v=WJu-4a9TJBo"
+    "https://www.youtube.com/watch?v=WJu-4a9TJBo",
+    "https://www.youtube.com/shorts/DrqaRCfEELU",
+    "https://www.youtube.com/watch?v=4YVbVvsuOJA",
+    "https://www.youtube.com/shorts/grOsXF9qTJ4",
+    "https://www.youtube.com/watch?v=8sVeYqlnjgE",
+    "https://www.youtube.com/shorts/7Me5yBB8ViI",
+    "https://www.youtube.com/watch?v=YlsWPLDVgWU",
+    "https://www.youtube.com/watch?v=7QQL6z8EvVs",
+    "https://www.youtube.com/shorts/g6GqiXdVNvw"
   ],
   "channels_cache": {
     "@Squeezie": {
