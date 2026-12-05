@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-05T05:01:45.325Z",
+  "updated_at": "2026-12-05T17:03:09.508Z",
   "retention_days": 30,
   "stats": {
-    "total_active_offers": 36,
-    "total_brands": 29,
+    "total_active_offers": 37,
+    "total_brands": 30,
     "total_channels": 24,
     "top_brands": [
       {
@@ -34,7 +34,17 @@
       {
         "brand": "Scuf",
         "active_codes": 1,
-        "total_mentions": 3
+        "total_mentions": 4
+      },
+      {
+        "brand": "IPLN",
+        "active_codes": 1,
+        "total_mentions": 1
+      },
+      {
+        "brand": "Reflare",
+        "active_codes": 1,
+        "total_mentions": 1
       },
       {
         "brand": "Holzkern",
@@ -145,11 +155,6 @@
         "brand": "LegalPlace",
         "active_codes": 1,
         "total_mentions": 1
-      },
-      {
-        "brand": "Incogni",
-        "active_codes": 1,
-        "total_mentions": 1
       }
     ],
     "top_channels": [
@@ -160,6 +165,14 @@
         "avatar": "https://yt3.googleusercontent.com/8e1-6kx0mo8BRgIkkO4u7auZlaACmHyAvaEeEtl1mW6csiZtli6p-PHDi7-R5ZkT-Afr98X_=s900-c-k-c0x00ffffff-no-rj",
         "active_codes": 4,
         "total_mentions": 4
+      },
+      {
+        "id": "UCaybrunQi8xWgPMgv1AYBHw",
+        "name": "TheiCollection",
+        "handle": "@TheiCollection",
+        "avatar": "https://yt3.googleusercontent.com/YOY2CmBga44F7Mja5HmH0exD6JTwAiETthp3OOrR9KgM4tsb04KzGroSw8cQ0Y30GL0uT85BCg=s900-c-k-c0x00ffffff-no-rj",
+        "active_codes": 3,
+        "total_mentions": 3
       },
       {
         "id": "UCTOAKgwfqqCbOytF3RNGGVw",
@@ -183,7 +196,7 @@
         "handle": "@Gotaga",
         "avatar": "https://yt3.googleusercontent.com/FQXhwoYYE7tmVnX54Lkp6qDgFbgSpCoTou-yRqcaxwbKRTDEwjpwjH3yFB55nK_p9MinEAvPCm8=s900-c-k-c0x00ffffff-no-rj",
         "active_codes": 2,
-        "total_mentions": 5
+        "total_mentions": 6
       },
       {
         "id": "UCDPK_MTu3uTUFJXRVcTJcEw",
@@ -210,12 +223,12 @@
         "total_mentions": 2
       },
       {
-        "id": "UCaybrunQi8xWgPMgv1AYBHw",
-        "name": "TheiCollection",
-        "handle": "@TheiCollection",
-        "avatar": "https://yt3.googleusercontent.com/YOY2CmBga44F7Mja5HmH0exD6JTwAiETthp3OOrR9KgM4tsb04KzGroSw8cQ0Y30GL0uT85BCg=s900-c-k-c0x00ffffff-no-rj",
-        "active_codes": 2,
-        "total_mentions": 2
+        "id": "UCA6rJQnIFgQOcjO-xtNV7lg",
+        "name": "Hardisk",
+        "handle": "@Hardisk",
+        "avatar": "https://yt3.googleusercontent.com/6rfYMXofbz_hog_NSYSYYEs4rNX9oJwArfWFRY04sB9XtuGWqWrK3Xqi_vp26ZFUxymYQm0rm08=s900-c-k-c0x00ffffff-no-rj",
+        "active_codes": 1,
+        "total_mentions": 1
       },
       {
         "id": "UChzNfUfgk7sQ5VOdy2r1Jow",
@@ -336,14 +349,6 @@
         "avatar": "https://yt3.googleusercontent.com/nITpEppzrNhVmiOCzBsmwQdjzaJ-qJnz4KKwqhbfXgTxdAkKP8ITAz3dlmdIOLPnm4nyxBdbOA=s900-c-k-c0x00ffffff-no-rj",
         "active_codes": 1,
         "total_mentions": 1
-      },
-      {
-        "id": "UCWedHS9qKebauVIK2J7383g",
-        "name": "Underscore_",
-        "handle": "@Underscore_",
-        "avatar": "https://yt3.googleusercontent.com/RUb9pWwhDr8-uv4WTOOvn_c6cc1K5yHa2dPrOx7nqT8K2Ez1wYnVUQO_4PCJwMxOtZGg9vvZbw=s900-c-k-c0x00ffffff-no-rj",
-        "active_codes": 1,
-        "total_mentions": 1
       }
     ]
   },
@@ -355,9 +360,9 @@
       "discount_value": 5,
       "discount_unit": "%",
       "discount_label": "-5%",
-      "offer": "Scuf offre 5% avec le code GOTAGA",
+      "offer": "Scuf t'offre 5% avec le code GOTAGA",
       "link": "http://scuf.co/Gotaga",
-      "video_url": "https://www.youtube.com/watch?v=2XjecSudYGU",
+      "video_url": "https://www.youtube.com/watch?v=VbLYsbIvuVU",
       "channel": {
         "id": "UCCFqUJYKT97UerMmb6DM0bw",
         "name": "GOTAGA",
@@ -365,9 +370,51 @@
         "avatar": "https://yt3.googleusercontent.com/FQXhwoYYE7tmVnX54Lkp6qDgFbgSpCoTou-yRqcaxwbKRTDEwjpwjH3yFB55nK_p9MinEAvPCm8=s900-c-k-c0x00ffffff-no-rj"
       },
       "first_seen_at": "2026-11-24T19:33:31.618Z",
-      "last_seen_at": "2026-12-05T05:01:45.325Z",
-      "mentions_count": 3,
-      "video_published_at": "2026-12-05T02:34:18+00:00"
+      "last_seen_at": "2026-12-05T17:03:09.508Z",
+      "mentions_count": 4,
+      "video_published_at": "2026-12-05T16:13:09+00:00"
+    },
+    {
+      "id": "ipln|theicollection|--aybrun-i8x-g--gv1----w",
+      "brand": "IPLN",
+      "promo_code": "THEICOLLECTION",
+      "discount_value": null,
+      "discount_unit": null,
+      "discount_label": null,
+      "offer": "Commande votre matériel chez IPLN avec le code THEICOLLECTION",
+      "link": "https://ipln.fr/content/31-theicollection?s=THEICOLLECTION",
+      "video_url": "https://www.youtube.com/watch?v=hevIexk5zzw",
+      "video_published_at": "2026-12-05T15:25:31+00:00",
+      "channel": {
+        "id": "UCaybrunQi8xWgPMgv1AYBHw",
+        "name": "TheiCollection",
+        "handle": "@TheiCollection",
+        "avatar": "https://yt3.googleusercontent.com/YOY2CmBga44F7Mja5HmH0exD6JTwAiETthp3OOrR9KgM4tsb04KzGroSw8cQ0Y30GL0uT85BCg=s900-c-k-c0x00ffffff-no-rj"
+      },
+      "first_seen_at": "2026-12-05T17:03:09.508Z",
+      "last_seen_at": "2026-12-05T17:03:09.508Z",
+      "mentions_count": 1
+    },
+    {
+      "id": "reflare|hardisk|---6r--n--g--cj--xt--7lg",
+      "brand": "Reflare",
+      "promo_code": "HARDISK",
+      "discount_value": 10,
+      "discount_unit": "%",
+      "discount_label": "-10%",
+      "offer": "sur votre premier mois",
+      "link": "https://reflare.io/?code=HARDISK",
+      "video_url": "https://www.youtube.com/watch?v=H9RdNE7co8I",
+      "video_published_at": "2026-12-05T10:00:28+00:00",
+      "channel": {
+        "id": "UCA6rJQnIFgQOcjO-xtNV7lg",
+        "name": "Hardisk",
+        "handle": "@Hardisk",
+        "avatar": "https://yt3.googleusercontent.com/6rfYMXofbz_hog_NSYSYYEs4rNX9oJwArfWFRY04sB9XtuGWqWrK3Xqi_vp26ZFUxymYQm0rm08=s900-c-k-c0x00ffffff-no-rj"
+      },
+      "first_seen_at": "2026-12-05T17:03:09.508Z",
+      "last_seen_at": "2026-12-05T17:03:09.508Z",
+      "mentions_count": 1
     },
     {
       "id": "holzkern|seppele|--5-4e8-c--2--d-vkj-oyo-",
@@ -1082,27 +1129,6 @@
       "first_seen_at": "2026-11-25T10:42:38.143Z",
       "last_seen_at": "2026-11-25T10:42:38.143Z",
       "mentions_count": 1
-    },
-    {
-      "id": "incogni|underscore|---ed--9q-ebau---2-7383g",
-      "brand": "Incogni",
-      "promo_code": "UNDERSCORE",
-      "discount_value": 60,
-      "discount_unit": "%",
-      "discount_label": "-60%",
-      "offer": "réduction de 60% sur l'abonnement annuel",
-      "link": "https://incogni.com/underscore",
-      "video_url": "https://www.youtube.com/watch?v=TMRT1mObK8U",
-      "channel": {
-        "id": "UCWedHS9qKebauVIK2J7383g",
-        "name": "Underscore_",
-        "handle": "@Underscore_",
-        "avatar": "https://yt3.googleusercontent.com/RUb9pWwhDr8-uv4WTOOvn_c6cc1K5yHa2dPrOx7nqT8K2Ez1wYnVUQO_4PCJwMxOtZGg9vvZbw=s900-c-k-c0x00ffffff-no-rj"
-      },
-      "first_seen_at": "2026-11-24T19:33:31.618Z",
-      "last_seen_at": "2026-11-24T19:33:31.618Z",
-      "mentions_count": 1,
-      "video_published_at": "2026-11-05T14:45:58+00:00"
     }
   ],
   "processed_videos": [
@@ -1631,7 +1657,19 @@
     "https://www.youtube.com/shorts/o5SjIBLGtbU",
     "https://www.youtube.com/shorts/Fyy8GaXRM-0",
     "https://www.youtube.com/shorts/fdcvIiXJOi8",
-    "https://www.youtube.com/shorts/9KvwCqkwfBA"
+    "https://www.youtube.com/shorts/9KvwCqkwfBA",
+    "https://www.youtube.com/watch?v=lxL6wx3LZ38",
+    "https://www.youtube.com/watch?v=ysMXMhVT3E0",
+    "https://www.youtube.com/shorts/fasr5KK75Yw",
+    "https://www.youtube.com/watch?v=VbLYsbIvuVU",
+    "https://www.youtube.com/shorts/0_t8ZgUG-O0",
+    "https://www.youtube.com/shorts/NXRuLQQRR9M",
+    "https://www.youtube.com/watch?v=RdDiFZ7SGHI",
+    "https://www.youtube.com/watch?v=H9RdNE7co8I",
+    "https://www.youtube.com/shorts/dxWRGvavxV0",
+    "https://www.youtube.com/watch?v=V27fte6lKNg",
+    "https://www.youtube.com/watch?v=hevIexk5zzw",
+    "https://www.youtube.com/shorts/VEiAjtFXNtA"
   ],
   "channels_cache": {
     "@Squeezie": {
