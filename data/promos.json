@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-05T17:03:09.508Z",
+  "updated_at": "2026-12-06T05:01:25.476Z",
   "retention_days": 30,
   "stats": {
-    "total_active_offers": 37,
-    "total_brands": 30,
+    "total_active_offers": 38,
+    "total_brands": 31,
     "total_channels": 24,
     "top_brands": [
       {
@@ -35,6 +35,11 @@
         "brand": "Scuf",
         "active_codes": 1,
         "total_mentions": 4
+      },
+      {
+        "brand": "Air up",
+        "active_codes": 1,
+        "total_mentions": 1
       },
       {
         "brand": "IPLN",
@@ -199,6 +204,14 @@
         "total_mentions": 6
       },
       {
+        "id": "UCWDyxFXoK_nPWfaw6f_sspw",
+        "name": "RebeuDeter",
+        "handle": "@RebeuDeter",
+        "avatar": "https://yt3.googleusercontent.com/8I2j2zpAmj2tYtWhCUUYJa7T18eHyJQKYsVBwrFx60aCdfHI5tTJEZye2K5MqN5NhCgi6SB-yco=s900-c-k-c0x00ffffff-no-rj",
+        "active_codes": 2,
+        "total_mentions": 2
+      },
+      {
         "id": "UCDPK_MTu3uTUFJXRVcTJcEw",
         "name": "Mcfly et Carlito",
         "handle": "@LeFatShow",
@@ -295,14 +308,6 @@
         "total_mentions": 1
       },
       {
-        "id": "UCWDyxFXoK_nPWfaw6f_sspw",
-        "name": "RebeuDeter",
-        "handle": "@RebeuDeter",
-        "avatar": "https://yt3.googleusercontent.com/8I2j2zpAmj2tYtWhCUUYJa7T18eHyJQKYsVBwrFx60aCdfHI5tTJEZye2K5MqN5NhCgi6SB-yco=s900-c-k-c0x00ffffff-no-rj",
-        "active_codes": 1,
-        "total_mentions": 1
-      },
-      {
         "id": "UCfznY5SlSoZoXN0-kBPtCdg",
         "name": "Fuze III",
         "handle": "@FuzeIII",
@@ -372,7 +377,28 @@
       "first_seen_at": "2026-11-24T19:33:31.618Z",
       "last_seen_at": "2026-12-05T17:03:09.508Z",
       "mentions_count": 4,
-      "video_published_at": "2026-12-05T16:13:09+00:00"
+      "video_published_at": "2026-12-06T02:20:16+00:00"
+    },
+    {
+      "id": "air-up|billy|----yx--o--n--faw6f-sspw",
+      "brand": "Air up",
+      "promo_code": "BILLY",
+      "discount_value": 10,
+      "discount_unit": "%",
+      "discount_label": "-10%",
+      "offer": "Sur votre achat, utilisez le code BILLY pour -10% du 26/12 au 05/01 (hors coffrets)",
+      "link": null,
+      "video_url": "https://www.youtube.com/watch?v=FmchvqCTP28",
+      "video_published_at": "2026-12-05T17:04:54+00:00",
+      "channel": {
+        "id": "UCWDyxFXoK_nPWfaw6f_sspw",
+        "name": "RebeuDeter",
+        "handle": "@RebeuDeter",
+        "avatar": "https://yt3.googleusercontent.com/8I2j2zpAmj2tYtWhCUUYJa7T18eHyJQKYsVBwrFx60aCdfHI5tTJEZye2K5MqN5NhCgi6SB-yco=s900-c-k-c0x00ffffff-no-rj"
+      },
+      "first_seen_at": "2026-12-06T05:01:25.476Z",
+      "last_seen_at": "2026-12-06T05:01:25.476Z",
+      "mentions_count": 1
     },
     {
       "id": "ipln|theicollection|--aybrun-i8x-g--gv1----w",
@@ -1669,7 +1695,12 @@
     "https://www.youtube.com/shorts/dxWRGvavxV0",
     "https://www.youtube.com/watch?v=V27fte6lKNg",
     "https://www.youtube.com/watch?v=hevIexk5zzw",
-    "https://www.youtube.com/shorts/VEiAjtFXNtA"
+    "https://www.youtube.com/shorts/VEiAjtFXNtA",
+    "https://www.youtube.com/shorts/R6y_7vEyteU",
+    "https://www.youtube.com/watch?v=UgR9ag80yZc",
+    "https://www.youtube.com/watch?v=FmchvqCTP28",
+    "https://www.youtube.com/shorts/bAO_j9XHHtY",
+    "https://www.youtube.com/shorts/CnQmycdRnoA"
   ],
   "channels_cache": {
     "@Squeezie": {
