@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-07T17:01:48.782Z",
+  "updated_at": "2026-12-08T05:02:05.132Z",
   "retention_days": 30,
   "stats": {
-    "total_active_offers": 38,
-    "total_brands": 31,
+    "total_active_offers": 39,
+    "total_brands": 32,
     "total_channels": 24,
     "top_brands": [
       {
@@ -30,6 +30,11 @@
         "brand": "Emma",
         "active_codes": 2,
         "total_mentions": 2
+      },
+      {
+        "brand": "air up®️",
+        "active_codes": 1,
+        "total_mentions": 1
       },
       {
         "brand": "Scuf",
@@ -196,6 +201,14 @@
         "total_mentions": 3
       },
       {
+        "id": "UChzNfUfgk7sQ5VOdy2r1Jow",
+        "name": "Maghla",
+        "handle": "@Maghla",
+        "avatar": "https://yt3.googleusercontent.com/AmhkX5Jeh3m8pbAs-yzlOXKC9R530xqjkO20U48J0iIvgaBCrjym-9Xi_UNATFJE8meaVbcbfsY=s900-c-k-c0x00ffffff-no-rj",
+        "active_codes": 2,
+        "total_mentions": 2
+      },
+      {
         "id": "UCCFqUJYKT97UerMmb6DM0bw",
         "name": "GOTAGA",
         "handle": "@Gotaga",
@@ -240,14 +253,6 @@
         "name": "Hardisk",
         "handle": "@Hardisk",
         "avatar": "https://yt3.googleusercontent.com/6rfYMXofbz_hog_NSYSYYEs4rNX9oJwArfWFRY04sB9XtuGWqWrK3Xqi_vp26ZFUxymYQm0rm08=s900-c-k-c0x00ffffff-no-rj",
-        "active_codes": 1,
-        "total_mentions": 1
-      },
-      {
-        "id": "UChzNfUfgk7sQ5VOdy2r1Jow",
-        "name": "Maghla",
-        "handle": "@Maghla",
-        "avatar": "https://yt3.googleusercontent.com/AmhkX5Jeh3m8pbAs-yzlOXKC9R530xqjkO20U48J0iIvgaBCrjym-9Xi_UNATFJE8meaVbcbfsY=s900-c-k-c0x00ffffff-no-rj",
         "active_codes": 1,
         "total_mentions": 1
       },
@@ -358,6 +363,27 @@
     ]
   },
   "offers": [
+    {
+      "id": "air-up--|flippe|--hz-f-fgk7s-5--dy2r1-ow",
+      "brand": "air up®️",
+      "promo_code": "FLIPPE",
+      "discount_value": 10,
+      "discount_unit": "%",
+      "discount_label": "-10%",
+      "offer": "10 % de réduction avec le code FLIPPE du 25/12 au 07/01 (hors coffrets et offres spéciales)",
+      "link": null,
+      "video_url": "https://www.youtube.com/watch?v=g4cIIdCnQsU",
+      "video_published_at": "2026-12-07T19:00:10+00:00",
+      "channel": {
+        "id": "UChzNfUfgk7sQ5VOdy2r1Jow",
+        "name": "Maghla",
+        "handle": "@Maghla",
+        "avatar": "https://yt3.googleusercontent.com/AmhkX5Jeh3m8pbAs-yzlOXKC9R530xqjkO20U48J0iIvgaBCrjym-9Xi_UNATFJE8meaVbcbfsY=s900-c-k-c0x00ffffff-no-rj"
+      },
+      "first_seen_at": "2026-12-08T05:02:05.132Z",
+      "last_seen_at": "2026-12-08T05:02:05.132Z",
+      "mentions_count": 1
+    },
     {
       "id": "scuf|gotaga|----q-----97-er-mb6--0bw",
       "brand": "Scuf",
@@ -1727,7 +1753,20 @@
     "https://www.youtube.com/shorts/2RdmZ1bANLU",
     "https://www.youtube.com/shorts/CsEM8HvjCoM",
     "https://www.youtube.com/watch?v=nyhhl8b5wR4",
-    "https://www.youtube.com/shorts/SFGHMph92o4"
+    "https://www.youtube.com/shorts/SFGHMph92o4",
+    "https://www.youtube.com/shorts/VdOgEMR3FTA",
+    "https://www.youtube.com/shorts/WCq4pJxlAuM",
+    "https://www.youtube.com/shorts/KE2f713eIro",
+    "https://www.youtube.com/shorts/GoqwbB0fvjQ",
+    "https://www.youtube.com/shorts/3tlOIBcOEBs",
+    "https://www.youtube.com/shorts/qZKmi51aEIo",
+    "https://www.youtube.com/watch?v=hM4ZD4CEvCU",
+    "https://www.youtube.com/shorts/hXbMpc1Qqzo",
+    "https://www.youtube.com/shorts/_DiKEVMIXHo",
+    "https://www.youtube.com/watch?v=g4cIIdCnQsU",
+    "https://www.youtube.com/shorts/tjf8JoSiotE",
+    "https://www.youtube.com/watch?v=933tASYj0Pk",
+    "https://www.youtube.com/shorts/IuN38kYSXj0"
   ],
   "channels_cache": {
     "@Squeezie": {
