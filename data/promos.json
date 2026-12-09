@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:01:47.503Z",
+  "updated_at": "2026-12-09T05:02:06.000Z",
   "retention_days": 30,
   "stats": {
     "total_active_offers": 39,
@@ -30,6 +30,11 @@
         "brand": "Emma",
         "active_codes": 2,
         "total_mentions": 2
+      },
+      {
+        "brand": "GT & iO",
+        "active_codes": 1,
+        "total_mentions": 1
       },
       {
         "brand": "air up®️",
@@ -160,11 +165,6 @@
         "brand": "Eight Sleep",
         "active_codes": 1,
         "total_mentions": 1
-      },
-      {
-        "brand": "LegalPlace",
-        "active_codes": 1,
-        "total_mentions": 1
       }
     ],
     "top_channels": [
@@ -193,12 +193,12 @@
         "total_mentions": 3
       },
       {
-        "id": "UCZo7D6E3ejS7KpsmpfVRRzw",
-        "name": "Aywen",
-        "handle": "@Aywen",
-        "avatar": "https://yt3.googleusercontent.com/im1Ym-hvszy5dfx7ebMzvWlc10gUdEUpUgGMsc50r_eiY1tnDcdfvSTYZRnor0TaooEi8HaPvuc=s900-c-k-c0x00ffffff-no-rj",
-        "active_codes": 3,
-        "total_mentions": 3
+        "id": "UCRhyS_ylPQ5GWBl1lK92ftA",
+        "name": "Léo - TechMaker",
+        "handle": "@LeoTechMaker",
+        "avatar": "https://yt3.googleusercontent.com/wwCy41EXBNY-h82fP_V3Gv9hv7WkRa_mWMVn4_wMcNSdlUQXbpcaRNSP4DIDYMnGA5v2No_F_w=s900-c-k-c0x00ffffff-no-rj",
+        "active_codes": 2,
+        "total_mentions": 2
       },
       {
         "id": "UChzNfUfgk7sQ5VOdy2r1Jow",
@@ -221,6 +221,14 @@
         "name": "RebeuDeter",
         "handle": "@RebeuDeter",
         "avatar": "https://yt3.googleusercontent.com/8I2j2zpAmj2tYtWhCUUYJa7T18eHyJQKYsVBwrFx60aCdfHI5tTJEZye2K5MqN5NhCgi6SB-yco=s900-c-k-c0x00ffffff-no-rj",
+        "active_codes": 2,
+        "total_mentions": 2
+      },
+      {
+        "id": "UCZo7D6E3ejS7KpsmpfVRRzw",
+        "name": "Aywen",
+        "handle": "@Aywen",
+        "avatar": "https://yt3.googleusercontent.com/im1Ym-hvszy5dfx7ebMzvWlc10gUdEUpUgGMsc50r_eiY1tnDcdfvSTYZRnor0TaooEi8HaPvuc=s900-c-k-c0x00ffffff-no-rj",
         "active_codes": 2,
         "total_mentions": 2
       },
@@ -271,14 +279,6 @@
         "avatar": "https://yt3.googleusercontent.com/VIUzUgC_byAkR-ZVQkcTNeu1bV2DL1r4edu993uQwKMwh14vrffbnZJUKRTM-G6-JVac1d8Vd2E=s900-c-k-c0x00ffffff-no-rj",
         "active_codes": 1,
         "total_mentions": 3
-      },
-      {
-        "id": "UCRhyS_ylPQ5GWBl1lK92ftA",
-        "name": "Léo - TechMaker",
-        "handle": "@LeoTechMaker",
-        "avatar": "https://yt3.googleusercontent.com/wwCy41EXBNY-h82fP_V3Gv9hv7WkRa_mWMVn4_wMcNSdlUQXbpcaRNSP4DIDYMnGA5v2No_F_w=s900-c-k-c0x00ffffff-no-rj",
-        "active_codes": 1,
-        "total_mentions": 1
       },
       {
         "id": "UC71wXCoTvVy63AW2s0jdwvw",
@@ -363,6 +363,27 @@
     ]
   },
   "offers": [
+    {
+      "id": "gt---io|rayneo5|---hy--yl--5---l1l-92ft-",
+      "brand": "GT & iO",
+      "promo_code": "RAYNEO5",
+      "discount_value": 5,
+      "discount_unit": "%",
+      "discount_label": "-5%",
+      "offer": "5 % de réduction supplémentaires",
+      "link": "https://dada.link/cyQPBp",
+      "video_url": "https://www.youtube.com/watch?v=REUvLt2MKI4",
+      "video_published_at": "2026-12-08T17:03:15+00:00",
+      "channel": {
+        "id": "UCRhyS_ylPQ5GWBl1lK92ftA",
+        "name": "Léo - TechMaker",
+        "handle": "@LeoTechMaker",
+        "avatar": "https://yt3.googleusercontent.com/wwCy41EXBNY-h82fP_V3Gv9hv7WkRa_mWMVn4_wMcNSdlUQXbpcaRNSP4DIDYMnGA5v2No_F_w=s900-c-k-c0x00ffffff-no-rj"
+      },
+      "first_seen_at": "2026-12-09T05:02:06.000Z",
+      "last_seen_at": "2026-12-09T05:02:06.000Z",
+      "mentions_count": 1
+    },
     {
       "id": "air-up--|flippe|--hz-f-fgk7s-5--dy2r1-ow",
       "brand": "air up®️",
@@ -1160,27 +1181,6 @@
       "last_seen_at": "2026-11-24T15:29:20.979Z",
       "mentions_count": 1,
       "video_published_at": "2026-11-09T17:00:04+00:00"
-    },
-    {
-      "id": "legalplace|aywenlp|---o7-6-3ej-7-psmpf---zw",
-      "brand": "LegalPlace",
-      "promo_code": "AYWENLP",
-      "discount_value": 15,
-      "discount_unit": "%",
-      "discount_label": "-15%",
-      "offer": "15% de réduction sur la création d'entreprise",
-      "link": "https://www.legalplace.fr/creation/creation-entreprise-2?codepromo=AYWENLP&utm_campaign=Aywen&utm_source=affilae&utm_medium=partner&ae=1163",
-      "video_url": "https://www.youtube.com/watch?v=MfUjveHz2Tk",
-      "video_published_at": "2026-11-08T20:54:04+00:00",
-      "channel": {
-        "id": "UCZo7D6E3ejS7KpsmpfVRRzw",
-        "name": "Aywen",
-        "handle": "@Aywen",
-        "avatar": "https://yt3.googleusercontent.com/im1Ym-hvszy5dfx7ebMzvWlc10gUdEUpUgGMsc50r_eiY1tnDcdfvSTYZRnor0TaooEi8HaPvuc=s900-c-k-c0x00ffffff-no-rj"
-      },
-      "first_seen_at": "2026-11-25T10:42:38.143Z",
-      "last_seen_at": "2026-11-25T10:42:38.143Z",
-      "mentions_count": 1
     }
   ],
   "processed_videos": [
@@ -1781,7 +1781,16 @@
     "https://www.youtube.com/shorts/RtSHrPXO50w",
     "https://www.youtube.com/watch?v=7fdkUbVvwmU",
     "https://www.youtube.com/shorts/qxcnITu3KJw",
-    "https://www.youtube.com/shorts/vKkyK90xcSk"
+    "https://www.youtube.com/shorts/vKkyK90xcSk",
+    "https://www.youtube.com/shorts/5VVerQWYWRM",
+    "https://www.youtube.com/watch?v=7GjTcrzMWBk",
+    "https://www.youtube.com/shorts/anoYMaRiAMQ",
+    "https://www.youtube.com/shorts/PdVMmYBVva8",
+    "https://www.youtube.com/watch?v=P9IZWFZ7WgM",
+    "https://www.youtube.com/watch?v=REUvLt2MKI4",
+    "https://www.youtube.com/shorts/jAAvGiGi4E0",
+    "https://www.youtube.com/shorts/fhwkfLs74nY",
+    "https://www.youtube.com/shorts/JPoKouHNMKc"
   ],
   "channels_cache": {
     "@Squeezie": {
