@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-09T05:02:06.000Z",
+  "updated_at": "2026-12-09T17:02:11.022Z",
   "retention_days": 30,
   "stats": {
     "total_active_offers": 39,
     "total_brands": 32,
-    "total_channels": 24,
+    "total_channels": 23,
     "top_brands": [
       {
-        "brand": "RHINOSHIELD",
-        "active_codes": 3,
-        "total_mentions": 3
+        "brand": "Rhinoshield",
+        "active_codes": 4,
+        "total_mentions": 4
       },
       {
         "brand": "Holy",
@@ -23,11 +23,6 @@
       },
       {
         "brand": "Xiaomi",
-        "active_codes": 2,
-        "total_mentions": 2
-      },
-      {
-        "brand": "Emma",
         "active_codes": 2,
         "total_mentions": 2
       },
@@ -142,6 +137,11 @@
         "total_mentions": 1
       },
       {
+        "brand": "Emma",
+        "active_codes": 1,
+        "total_mentions": 1
+      },
+      {
         "brand": "Lelo",
         "active_codes": 1,
         "total_mentions": 1
@@ -191,6 +191,14 @@
         "avatar": "https://yt3.googleusercontent.com/7BzztInwDwguh28K0GAWJhvvNXvTQOc4_ziTmHOUSAN2uOV3Qwm_qPmyFQrAu0t5W0vTbhIY=s900-c-k-c0x00ffffff-no-rj",
         "active_codes": 3,
         "total_mentions": 3
+      },
+      {
+        "id": "UCJy0lX8ThZ7lCtst7JnegWQ",
+        "name": "Jojol",
+        "handle": "@Jojol",
+        "avatar": "https://yt3.googleusercontent.com/LynLoLgkMKW3yJ-jx8FwJxAGfPBXnp_RPYJTdkZKag6qhvf68UxGPU1epcREv2o6Kb4YB2178rg=s900-c-k-c0x00ffffff-no-rj",
+        "active_codes": 2,
+        "total_mentions": 2
       },
       {
         "id": "UCRhyS_ylPQ5GWBl1lK92ftA",
@@ -289,14 +297,6 @@
         "total_mentions": 1
       },
       {
-        "id": "UCJy0lX8ThZ7lCtst7JnegWQ",
-        "name": "Jojol",
-        "handle": "@Jojol",
-        "avatar": "https://yt3.googleusercontent.com/LynLoLgkMKW3yJ-jx8FwJxAGfPBXnp_RPYJTdkZKag6qhvf68UxGPU1epcREv2o6Kb4YB2178rg=s900-c-k-c0x00ffffff-no-rj",
-        "active_codes": 1,
-        "total_mentions": 1
-      },
-      {
         "id": "UCAcAnMF0OrCtUep3Y4M-ZPw",
         "name": "HugoDécrypte - Actus du jour",
         "handle": "@hugodecrypteactus",
@@ -351,18 +351,31 @@
         "avatar": "https://yt3.googleusercontent.com/tk7oHsJutrdeI80Zzf5jvxT3nfwX5ZR4Qx9eguHLDIHYI30mg2nhfNsbQpU9vHUE1MEN8Zcbc30=s900-c-k-c0x00ffffff-no-rj",
         "active_codes": 1,
         "total_mentions": 1
-      },
-      {
-        "id": "UCC_r3spMB5i5QKgtdNVO0OQ",
-        "name": "Pierre Croce",
-        "handle": "@PierreCroce",
-        "avatar": "https://yt3.googleusercontent.com/nITpEppzrNhVmiOCzBsmwQdjzaJ-qJnz4KKwqhbfXgTxdAkKP8ITAz3dlmdIOLPnm4nyxBdbOA=s900-c-k-c0x00ffffff-no-rj",
-        "active_codes": 1,
-        "total_mentions": 1
       }
     ]
   },
   "offers": [
+    {
+      "id": "rhinoshield|jojol-xmas26|---y0l-8-h-7l-tst7-neg--",
+      "brand": "Rhinoshield",
+      "promo_code": "Jojol-XMAS26",
+      "discount_value": null,
+      "discount_unit": null,
+      "discount_label": null,
+      "offer": "Coques de protection RhinoShield",
+      "link": "https://url.rhinoshield.fr/Jojol-XMAS26",
+      "video_url": "https://www.youtube.com/watch?v=meluTMYhHg4",
+      "video_published_at": "2026-12-09T15:16:29+00:00",
+      "channel": {
+        "id": "UCJy0lX8ThZ7lCtst7JnegWQ",
+        "name": "Jojol",
+        "handle": "@Jojol",
+        "avatar": "https://yt3.googleusercontent.com/LynLoLgkMKW3yJ-jx8FwJxAGfPBXnp_RPYJTdkZKag6qhvf68UxGPU1epcREv2o6Kb4YB2178rg=s900-c-k-c0x00ffffff-no-rj"
+      },
+      "first_seen_at": "2026-12-09T17:02:11.022Z",
+      "last_seen_at": "2026-12-09T17:02:11.022Z",
+      "mentions_count": 1
+    },
     {
       "id": "gt---io|rayneo5|---hy--yl--5---l1l-92ft-",
       "brand": "GT & iO",
@@ -1160,27 +1173,6 @@
       "first_seen_at": "2026-11-25T10:37:33.681Z",
       "last_seen_at": "2026-11-25T10:37:33.681Z",
       "mentions_count": 1
-    },
-    {
-      "id": "emma|croce|----r3sp--5i5--gtd---0--",
-      "brand": "Emma",
-      "promo_code": "CROCE",
-      "discount_value": 10,
-      "discount_unit": "%",
-      "discount_label": "-10%",
-      "offer": "10% de réduction supplémentaire sur les produits en promotion",
-      "link": "http://emma.fr/?utm_source=youtube&utm_medium=influencer&utm_campaign=PierreCroce&utm_code=CROCE",
-      "video_url": "https://www.youtube.com/watch?v=0BKnHec27kk",
-      "channel": {
-        "id": "UCC_r3spMB5i5QKgtdNVO0OQ",
-        "name": "Pierre Croce",
-        "handle": "@PierreCroce",
-        "avatar": "https://yt3.googleusercontent.com/nITpEppzrNhVmiOCzBsmwQdjzaJ-qJnz4KKwqhbfXgTxdAkKP8ITAz3dlmdIOLPnm4nyxBdbOA=s900-c-k-c0x00ffffff-no-rj"
-      },
-      "first_seen_at": "2026-11-24T15:29:20.979Z",
-      "last_seen_at": "2026-11-24T15:29:20.979Z",
-      "mentions_count": 1,
-      "video_published_at": "2026-11-09T17:00:04+00:00"
     }
   ],
   "processed_videos": [
@@ -1790,7 +1782,23 @@
     "https://www.youtube.com/watch?v=REUvLt2MKI4",
     "https://www.youtube.com/shorts/jAAvGiGi4E0",
     "https://www.youtube.com/shorts/fhwkfLs74nY",
-    "https://www.youtube.com/shorts/JPoKouHNMKc"
+    "https://www.youtube.com/shorts/JPoKouHNMKc",
+    "https://www.youtube.com/shorts/_KmpBH61BHQ",
+    "https://www.youtube.com/watch?v=nSBgInIuCFE",
+    "https://www.youtube.com/shorts/SIPCP3m0WIw",
+    "https://www.youtube.com/shorts/eA2FbmFkdTw",
+    "https://www.youtube.com/shorts/C7n5_MmjdY8",
+    "https://www.youtube.com/shorts/SDSZE0281I4",
+    "https://www.youtube.com/shorts/9fsXokTg-sw",
+    "https://www.youtube.com/shorts/Psz69d0H9u0",
+    "https://www.youtube.com/shorts/M1bmZR48aOE",
+    "https://www.youtube.com/shorts/94NqquU51zI",
+    "https://www.youtube.com/shorts/CNgpqYq7-D4",
+    "https://www.youtube.com/watch?v=meluTMYhHg4",
+    "https://www.youtube.com/shorts/uDXZpjaou70",
+    "https://www.youtube.com/shorts/SbTWCxLZvpw",
+    "https://www.youtube.com/watch?v=XJ3f4Ah5mtQ",
+    "https://www.youtube.com/shorts/PelO2weZBjc"
   ],
   "channels_cache": {
     "@Squeezie": {
